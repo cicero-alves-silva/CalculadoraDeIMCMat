@@ -1,5 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="EstiloBotaoOverflow" parent="Widget.AppCompat.ActionButton.Overflow">
+    <style name="EstiloBotaoOverflow"
+        parent="Widget.AppCompat.ActionButton.Overflow">
         <item name="android:tint">@color/white</item>
     </style>
 
@@ -8,6 +9,8 @@
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
         <item name="actionOverflowButtonStyle">@style/EstiloBotaoOverflow</item>
+        <item name="android:colorBackground">
+            @color/corAzulClaro</item>
     </style>
 
     <style name="Theme.CalculadoraDeIMCMat" parent="Base.Theme.CalculadoraDeIMCMat" />
