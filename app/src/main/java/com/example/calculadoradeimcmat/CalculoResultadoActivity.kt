@@ -52,5 +52,14 @@ class CalculoResultadoActivity : AppCompatActivity() {
                 }
             }
         }
+        binding.includeAppBar.materialToolbar.setOnMenuItemClickListener { menuItem ->
+            when(menuItem.itemId) {
+                R.id.miDireitosAutorais -> {
+                    //ABRIR A TELA DE CRÉDITOS DO APP
+                    true
+                }
+                else -> false
+            }
+        }
     }
 }
